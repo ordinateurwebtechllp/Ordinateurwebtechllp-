@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ordinateur Webtech LLP — Your Trusted Outsourcing Partner</title>
+  <meta name="description" content="Customer Support, Appointment Setting, Virtual Assistance, Lead Generation, CRM/Admin Support, Email & Chat Support, Real Estate Calling, E-commerce Support" />
+  <style>
+    :root{ --blue:#0b63d1; --dark:#0b2340; --muted:#6b7280; --bg:#f7fbff; --card:#ffffff; }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:var(--dark);-webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,var(--blue),#0b87ff);color:#fff;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:8px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+    .logo span{font-size:20px}
+    .nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:18px}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:56px 0}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{color:var(--muted);line-height:1.5}
+    .cta{margin-top:18px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:#fff;color:var(--blue)}
+    .btn-outline{border:2px solid rgba(255,255,255,0.18);color:#fff;background:transparent}
+
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(11,35,64,0.06);padding:20px}
+    .contact-card h3{margin:0 0 8px}
+    .contact-list{display:flex;flex-direction:column;gap:8px;margin-top:6px}
+
+    main{padding:36px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .service{padding:18px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);min-height:120px}
+    .service h4{margin:0 0 8px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    .about{display:flex;gap:20px;align-items:center;margin-top:28px}
+    .about p{color:var(--muted)}
+
+    footer{border-top:1px solid #eef3fb;padding:24px 0;color:var(--muted)}
+
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:600px){
+      .grid{grid-template-columns:1fr}
+      .nav a{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><span>OW</span></div>
+        <div>
+          <div style="font-weight:700">Ordinateur Webtech LLP</div>
+          <div style="font-size:13px;opacity:0.95">Your Trusted Outsourcing Partner</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container hero">
+    <div>
+      <h1>Reliable Outsourcing — Scalable Teams, Measurable Results</h1>
+      <p>We provide skilled remote teams and business support services that save cost and boost efficiency. From customer support to lead generation and CRM administration — we build processes that let your business scale with confidence.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">Get a Quote</a>
+        <a class="btn btn-outline" href="#services">View Services</a>
+      </div>
+
+      <section id="services" style="margin-top:28px">
+        <div class="card" style="margin-top:14px">
+          <h3 style="margin:0 0 10px">Our Services</h3>
+          <div class="grid" style="margin-top:12px">
+            <div class="service"><h4>Customer Support</h4><p>Multichannel voice, email & chat support to keep your customers happy.</p></div>
+            <div class="service"><h4>Appointment Setting</h4><p>Qualified appointments and calendar management for sales teams.</p></div>
+            <div class="service"><h4>Virtual Assistance</h4><p>Administrative support, scheduling, and executive assistance.</p></div>
+            <div class="service"><h4>Lead Generation</h4><p>Targeted prospecting, list building and outreach to fill your pipeline.</p></div>
+            <div class="service"><h4>CRM / Admin Support</h4><p>Data entry, CRM hygiene, ticketing, and back-office operations.</p></div>
+            <div class="service"><h4>Email & Chat Support</h4><p>Quick, accurate responses across email and live chat platforms.</p></div>
+            <div class="service"><h4>Real Estate Calling</h4><p>Property follow-ups, lead qualification and appointment coordination.</p></div>
+            <div class="service"><h4>E-commerce Support</h4><p>Order management, returns, and customer care for online stores.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:18px">
+        <div class="about">
+          <div class="card" style="flex:1">
+            <h3 style="margin:0 0 8px">Why choose Ordinateur Webtech LLP?</h3>
+            <p>We combine experienced staff, reliable infrastructure and simple pricing to deliver consistent, measurable support. Flexible engagement models, scalable teams, and a strong focus on quality make us the preferred partner for businesses looking to outsource non-core functions.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside>
+      <div class="card contact-card">
+        <h3>Contact</h3>
+        <div class="contact-list">
+          <div><strong>Phone:</strong> <a href="tel:+917290980442">+91 7290980442</a></div>
+          <div><strong>Email:</strong> <a href="mailto:sumitv30@outlook.com">sumitv30@outlook.com</a></div>
+          <div><strong>Location:</strong> Based in Delhi, India</div>
+        </div>
+        <hr style="margin:12px 0;border:none;border-top:1px solid #eef3fb" />
+        <div style="font-size:14px;color:var(--muted)">Request a tailored proposal or pilot — we offer 2-week pilot engagements to validate fit before scaling.</div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="card">
+        <h4 style="margin:0 0 8px">Quick Quote</h4>
+        <p style="margin:0 0 10px;color:var(--muted)">Complete this short form and we will send a customised costing within 24 hours.</p>
+        <form id="quoteForm" onsubmit="event.preventDefault();alert('Thanks — we will contact you shortly.');">
+          <div style="margin-bottom:8px"><input required placeholder="Your name" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefb" /></div>
+          <div style="margin-bottom:8px"><input required placeholder="Company name" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefb" /></div>
+          <div style="margin-bottom:8px"><input required placeholder="Email" type="email" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefb" /></div>
+          <div><button class="btn btn-primary" style="width:100%">Request Quote</button></div>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <main class="container">
+    <div class="card" style="padding:20px">
+      <h3 style="margin:0 0 10px">How we work</h3>
+      <p style="margin:0;color:var(--muted)">We start with a short pilot, align on SLAs and KPIs, then scale the team as needed. Simple pricing, secure operations and transparent reporting ensure you always know the value you receive.</p>
+    </div>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+      <div style="font-weight:700">Ordinateur Webtech LLP</div>
+      <div style="font-size:14px;color:var(--muted)">Phone: +91 7290980442 | Email: sumitv30@outlook.com | Based in Delhi, India</div>
+    </div>
+  </footer>
+
+</body>
+</html
